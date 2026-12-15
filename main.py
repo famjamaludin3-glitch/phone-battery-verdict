@@ -15,6 +15,7 @@ LINE = (
 
 
 def main() -> None:
+    assert len(LINE.split()) <= 25, "entry must be 25 words or fewer"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
